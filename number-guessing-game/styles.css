@@ -1,0 +1,101 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    background-color: #ff99bb;
+}
+
+main {
+    width: 500px;
+    margin: auto;
+    background-color: #FFF0F5;
+    padding: 25px;
+    text-align: center;
+    border-radius: 40px;
+}
+
+h1 {
+    text-align: center;
+    color: #ff4d88
+}
+
+h3 {
+    text-align: center;
+    color: #ff1a66
+}
+
+/* Mensajes correcto, incorrecto y terminado */
+h2 { /* Correcto */
+    font-size: 18px;
+    text-align: center;
+    background-color: #a7f1a7;
+    color: #1cb01c;
+    padding: 30px 15px;
+    border: #7bea7b;
+    border-style: solid;
+    border-width: 2px;
+}
+
+h4 { /* Incorrecto */
+    font-size: 18px;
+    text-align: center;
+    background-color: #ffb3b3;
+    color: #ff3333;
+    padding: 30px 15px;
+    border: #ff9999;
+    border-style: solid;
+    border-width: 2px;
+}
+
+h5 { /* Terminado */
+    font-size: 18px;
+    text-align: center;
+    background-color: #FFE28A;
+    color: #D19D00;
+    padding: 30px 15px;
+    border: #FFD65C;
+    border-style: solid;
+    border-width: 2px;
+}
+
+.text {
+    margin-bottom: 5px;
+    border-radius: 5px;    
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input {
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    font: inherit;
+    text-align: center;
+}
+
+select {
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    font: inherit;
+    text-align: center;
+}
+
+button {
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    font: inherit;
+    cursor: pointer;
+    border-radius: 10px;
+    background-color: #7a8790;
+    color: #ffffff;
+    font-size: 20px;
+    transition: all 0.4s ease-in-out;
+}
+
+button:hover {
+    background-color: #C2C2C2;
+}
