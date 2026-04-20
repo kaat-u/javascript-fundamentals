@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calorie Calculator</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main>
+        <h1>MEAL AND CALORIE CALCULATOR</h1>
+        
+        <form action="">
+            <label for="meal" class="text">Select the meal option</label>
+                <select id="meal">
+                    <option value="1">Breakfast</option>
+                    <option value="2">Lunch</option>
+                    <option value="3">Dinner</option>
+                    <option value="4">Snack</option>
+                </select>
+
+            <label for="size" class="text">Select the portion size</label>
+                <select id="size">
+                    <option value="1">Light</option>
+                    <option value="2">Standard</option>
+                    <option value="3">Large</option>
+                </select>
+            
+            <button onclick="calculateDiet()" type="button">CALCULATE</button>
+
+            <div id="name"></div>
+            <div id="portion"></div>
+            <div id="calories"></div>
+        </form>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
