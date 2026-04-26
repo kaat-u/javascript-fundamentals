@@ -14,6 +14,9 @@ Each folder contains an independent mini-project:
 - 🎯 Number Guessing Game  
   A game where the user must guess a random number between 1 and 10 within a limited number of attempts.
 
+- 🔐 Smart Password Generator  
+  Generates secure random passwords with customizable options.
+
 ## Technologies Used
 
 - HTML5
